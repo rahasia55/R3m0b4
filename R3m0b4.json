@@ -1,7 +1,7 @@
 [
   {
   "visibility": "VISIBLE",
- "upgrade_skin_enabled": true,
+ "upgrade_skin_enabled": false,
   "min_version": "1.7",
   "app_name": "Remoba Tools",
   "dialog_title": "new version available, click update now",
