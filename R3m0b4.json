@@ -9,7 +9,7 @@
   "dialog_message": "versi baru tersedia, klik update sekarang",
   "button_update": "Update",
   "button_cancel": "Cancel",
-  "cancelable": false,
+  "cancelable": true,
   "info": "tes",
   "link_update": "https://play.google.com/store/apps/details?id=com.Remoba.Tools.MLSkinHub.Injector",
 "tutor_main": "https://youtube.com/shorts/nCjCMuS6Xcs?si=UtEWWGokBbjBo8kb",
